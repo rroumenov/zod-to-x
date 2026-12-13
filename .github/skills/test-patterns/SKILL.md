@@ -7,7 +7,7 @@ description: |
 ## Test Infrastructure
 
 - **Framework:** Vitest (globals mode — `describe`, `test`, `expect` available without import)
-- **Config:** `vitest.config.ts` — environment: node, includes `**/*.{test,spec}.{ts,js}`
+- **Config:** `vitest.config.mts` — environment: node, includes `**/*.{test,spec}.{ts,js}`
 - **Command:** `npm test` (deletes `err-*` files first, then `vitest --run`)
 - **Critical:** Always `npm run build` before `npm test` — tests import from `dist/`
 
